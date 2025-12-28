@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Muhammad Muqeet, a dedicated Frontend Developer with experience in building modern, scalable, and user-centric web applications. I specialize in developing ecommerce platforms and interactive interfaces using React, Redux Toolkit, Tailwind CSS, and Firebase.<br><br>I focus on clean architecture, maintainable code, and performance-optimized solutions. My work emphasizes responsiveness, usability, and real-world application logic rather than static UI.<br><br>GitHub: https://github.com/muqqeett
+I am Muhammad Muqeet, a dedicated Frontend Developer with experience in building modern, scalable, and user-centric web applications. I specialize in developing ecommerce platforms and interactive interfaces using React, Redux Toolkit, Tailwind CSS, and Firebase.<br><br>I focus on clean architecture, maintainable code, and performance-optimized solutions. My work emphasizes responsiveness, usability, and real-world application logic rather than static UI.<br><br>GitHub: https://github.com/muqqeett<br>Linkedin: https://www.linkedin.com/in/muhammadmuqeet04/<br>Email: m.muqeetrasul16@gmail.com
 
 
 # 💻 Tech Stack:
